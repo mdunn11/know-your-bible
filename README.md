@@ -1,40 +1,64 @@
 # Know Your Bible
 
-IAFIM's Bible Facts and Quiz study tool. This is a standalone static site for a separate GitHub Pages repository. It does not modify WordPress, the Scripture memory tool, or DNS. It has not been published.
+A free Bible study resource from I Am Free Indeed Ministries.
 
-## Included
+Explore Bible facts and practice what you learn through quizzes that encourage you to open Scripture, notice details, and grow in your knowledge of God’s Word.
 
-- 100 searchable Bible-fact entries, organized by topic and primary Bible book.
-- 400 unique question stems: 200 Basic and 200 Beyond Basic.
-- Basic, Beyond Basic and Mixed quizzes of 15 questions each.
-- No automatic repeats until the browser's selected pool is exhausted. Mixed uses the same underlying history. There are thirteen full 15-question attempts per level, then five remaining questions. The final shorter attempt is disclosed. A confirmed restart is required before repeats.
-- Optional reference hints; open Bible Gateway passages in a separate tab.
-- Shuffled choices and question order; explanations after checking each answer, plus final review.
-- Skip and return, previous/next navigation, numbered question navigation, and saved quiz/resume.
-- No timer, account, payment, analytics, external JavaScript, or personal-information collection.
-- Self-hosted official fonts and approved ministry logo. License files accompany fonts.
-- Free external study links and guidance about optional reference books and church-based learning.
+## Bible Facts
 
-## Use
+Browse 100 Bible-fact entries by topic or Bible book, or search for people, places, and events. Each entry includes a reference showing where to read more.
 
-Serve this directory as static files, or open the provided self-contained HTML preview. On GitHub Pages publish the repository's main branch, root directory. Do not upload a ZIP to GitHub as the site itself; extract files first. A new repository is recommended. Do not overwrite the memory-verse repository. No custom domain is configured or assumed.
+## Bible Quizzes
 
-## Content and review
+Choose from:
 
-`bank.txt` contains 100 passage records, each with two Basic and two Beyond Basic questions. `build_data.py` generates the deployable `data.js`, editorial `content-review.csv`, and validation report. The build requires the downloaded KJV verification text locally; it is not needed at runtime.
+- Basic: Main facts, familiar people, places, and events.
+- Beyond Basic: Details discovered through closer reading.
+- Mixed: Questions from both levels.
 
-`content-review.csv` contains every question, correct answer, explanation, reference and source passage. Check this before publishing. Verse ranges were checked to exist in the 66-book KJV source; structural validation is not a substitute for editorial judgment. Questions are textual or Bible-organization facts, not doctrinal interpretations. Descriptions of violence are non-graphic. Authorship questions distinguish an opening's named writer from an unnamed writer. The app does not claim a settled author for Hebrews.
+The question bank contains 400 questions, with 200 at each level. A full quiz includes 15 randomly selected questions.
 
-Book counts/order use the Bible's table of contents. Scripture verification text is the public-domain KJV collection at https://github.com/thiagobodruk/bible/blob/master/json/en_kjv.json. The JSON downloaded for verification remains a build/review artifact and is excluded from the website ZIP. External links may contain interpretations; the further-study page distinguishes these from Scripture itself. No purchase recommendation or ministry endorsement of every external teaching is implied.
+## Learn at Your Own Pace
 
-Stable question identifiers are stored in browser history. Preserve existing IDs when editing content. Append new records rather than moving existing rows, or migrate history explicitly.
+- No timer.
+- Optional “Need a reference?” help.
+- Explanations and references after each answer.
+- Skip questions and return before finishing.
+- Review every answer at the end.
+- Resume a saved quiz in the same browser.
 
-## Storage
+Looking up a passage is encouraged. The goal is to know your Bible, not simply earn a score.
 
-Only question IDs and the current quiz's answers/options are saved in localStorage under `iafim-bible-study-v1`. Nothing is sent to IAFIM. Different browsers/devices/origins have separate histories. Clearing browser data resets history. If storage fails, the app shows a warning and remains usable in memory. Starting a new quiz replaces unfinished work after confirmation. Pool restart also requires confirmation and clears the saved session.
+## Question History
 
-## Verification
+The tool remembers questions already shown in your browser. Mixed quizzes share the same history as the individual levels.
 
-Run `node tests/test.cjs`. Checks cover the full pools, non-repeat history, Mixed sharing, exhausted pools, grading, answer choice integrity, malformed sessions, real UI control flow through a DOM adapter, resume, hints, skip/finish/review and unavailable storage.
+Questions do not repeat automatically when a pool is exhausted. You can complete the remaining shorter quiz, then choose whether to restart the pool.
 
-No browser rendering test was run because a supported browser tool was unavailable in this session. Phone/tablet/desktop visual checks and keyboard/screen-reader review are still required before public release. The HTML and CSS include semantic forms, real buttons, visible focus, reduced-motion support, readable fonts, responsive layouts, and text feedback that does not rely only on color; this is not a claim of certified WCAG conformance.
+History and saved quizzes are stored on your device. Changing browsers or devices, clearing browser data, or moving to a different website address starts a separate history. Saving may be unavailable in some browser settings.
+
+## Scripture and Study
+
+Scripture references and answer checks use the King James Version. You are welcome to study in the Bible translation you understand best. Check footnotes where wording or verse numbering differs.
+
+Questions focus on the biblical text and the Bible’s organization. They do not attempt to settle disputed authorship or add doctrinal interpretation.
+
+Continue learning through your local church’s Bible studies, Sunday school, small groups, and trusted Bible teachers.
+
+## Publishing with GitHub Pages
+
+1. Open this repository’s Settings.
+2. Select Pages.
+3. Choose “Deploy from a branch.”
+4. Select the main branch and the root folder.
+5. Save.
+
+Keep index.html, styles.css, app.js, core.js, data.js, and the assets folder together.
+
+## Ministry
+
+I Am Free Indeed Ministries
+
+You Can Be Free Indeed.
+
+Website: https://iafim.org/
