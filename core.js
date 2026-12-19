@@ -16,10 +16,10 @@
     return chosen.map(q=>({id:q.id,options:shuffle(q.options,random)}));
   }
   function grade(entries,answers,lookup){let correct=0,unanswered=0;for(const e of entries){if(!Object.hasOwn(answers,e.id))unanswered++;else if(answers[e.id]===lookup.get(e.id).answer)correct++;}return {correct,unanswered,answered:entries.length-unanswered,total:entries.length};}
-  function validateSession(value,lookup){
-    if(!value||!Array.isArray(value.entries)||value.entries.length<1||value.entries.length>15)return null;
-    if(new Set(value.entries.map(e=>e.id)).size!==value.entries.length)return null;
-    for(const e of value.entries){const q=lookup.get(e.id);if(!q||!Array.isArray(e.options)||e.options.length!==4||new Set(e.options).size!==4||e.options.some(x=>!q.options.includes(x)))return null;}
+  function validateSession(value,lookup,{maxQuestions=15}={}){
+    if(!value||!Array.isArray(value.entries)||value.entries.length<1||value.entries.length>maxQuestions)return null;
+    if(new Set(value.entries.map(e=>e?.id)).size!==value.entries.length)return null;
+    for(const e of value.entries){if(!e||typeof e!=='object')return null;const q=lookup.get(e.id);if(!q||!Array.isArray(e.options)||e.options.length!==q.options.length||new Set(e.options).size!==q.options.length||e.options.some(x=>!q.options.includes(x)))return null;}
     const answers={};for(const e of value.entries){if(Object.hasOwn(value.answers||{},e.id)&&lookup.get(e.id).options.includes(value.answers[e.id]))answers[e.id]=value.answers[e.id];}
     return {entries:value.entries,answers,index:Number.isInteger(value.index)?Math.max(0,Math.min(value.index,value.entries.length-1)):0,finished:value.finished===true,level:['basic','beyond','mixed'].includes(value.level)?value.level:'mixed'};
   }

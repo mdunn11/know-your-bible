@@ -62,3 +62,20 @@ I Am Free Indeed Ministries
 You Can Be Free Indeed.
 
 Website: https://iafim.org/
+
+
+## Gentle Mode
+
+Select **Gentle Mode** inside this same tool for clear wording, smaller steps, and a slower pace. It welcomes children, families, older learners, and anyone who prefers that approach. A parent, caregiver, or trusted person can study alongside the learner.
+
+- 50 short facts, shown one at a time.
+- Five questions per quiz and three answer choices.
+- A separate set of familiar Bible facts with short explanations and no trick questions.
+- Bible-reference help, optional retries, and an encouraging review without a numerical score.
+- No timer or forced automatic advancement.
+
+Standard mode retains its 400 questions, level choices, and existing progress key. Gentle progress is stored separately under `iafim-bible-study-gentle-v1`; the selected mode is stored under `iafim-bible-study-mode-v1`. Switching modes preserves each mode's unfinished quiz and question history. Restarting one mode's pool does not reset the other mode. Saved progress is local to this device and browser.
+
+Gentle explanations are learning summaries, not rewritten Bible quotations. Passage links open KJV by default; learners may select their preferred translation there. Content may be read with help from a trusted person.
+
+Keep `gentle-data.js` with the other site files when updating. Upload all updated files in one commit. The CNAME and assets do not need to be replaced. The `?v=gentle-1` file references help browsers request the matching version of the update.
