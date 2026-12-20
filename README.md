@@ -2,6 +2,8 @@
 
 A free Bible study resource from I Am Free Indeed Ministries.
 
+**Visit the app:** https://biblefacts.iafim.org/
+
 Explore Bible facts and practice what you learn through quizzes that encourage you to open Scripture, notice details, and grow in your knowledge of God’s Word.
 
 ## Bible Facts
@@ -45,6 +47,14 @@ Questions focus on the biblical text and the Bible’s organization. They do not
 
 Continue learning through your local church’s Bible studies, Sunday school, small groups, and trusted Bible teachers.
 
+## Run Locally
+
+Download or clone this repository, then open `index.html` in your browser.
+
+No package installation or build step is required. Keep the HTML, CSS, JavaScript files, and assets folder together.
+
+Progress is saved in your browser when storage is available. Use the same browser and website address to return to your saved progress.
+
 ## Publishing with GitHub Pages
 
 1. Open this repository’s Settings.
@@ -53,7 +63,9 @@ Continue learning through your local church’s Bible studies, Sunday school, sm
 4. Select the main branch and the root folder.
 5. Save.
 
-Keep index.html, styles.css, app.js, core.js, data.js, and the assets folder together.
+Keep `index.html`, `styles.css`, `app.js`, `core.js`, `data.js`, `gentle-data.js`, and the `assets` folder together at the repository root.
+
+This repository uses the custom domain `biblefacts.iafim.org`. Keep the existing `CNAME` file when updating the site.
 
 ## Ministry
 
